@@ -14,12 +14,12 @@ import io.swagger.v3.oas.annotations.servers.Server;
 @Configuration
 @OpenAPIDefinition(
     info = @Info(
-        title = "Api Sensores",
+        title = "API de Livros e Autores",
         version = "v1",
-        description = "API para genenciamento de dados recebidos de sensores diversos",
+        description = "API para gerenciamento de livros e autores, com autenticação JWT e documentação Swagger/OpenAPI",
         contact = @Contact(
-            name = "Marco Carvalho",
-            email = "marco.carvalho@cps.sp.gov.br"
+            name = "Daniel",
+            email = "dandanmatunoshita@email.com"
         ),
         license = @License(
             name = "MIT",
@@ -27,8 +27,8 @@ import io.swagger.v3.oas.annotations.servers.Server;
         )
     ),
     servers = {
-        @Server(url="/", description="Servidor atual"),
-        @Server(url="https://api-de-teste.sistema.com", description="Servidor de Testes")
+        @Server(url = "/", description = "Servidor local"),
+        @Server(url = "https://api-de-teste.sistema.com", description = "Servidor de testes")
     },
     security = @SecurityRequirement(name = "bearerAuth")
 )
@@ -39,5 +39,4 @@ import io.swagger.v3.oas.annotations.servers.Server;
     bearerFormat = "JWT"
 )
 public class OpenApiConfig {
-    
 }
